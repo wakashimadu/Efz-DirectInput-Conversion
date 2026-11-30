@@ -1,4 +1,4 @@
-# Efz DirectInput Conversion
+# EFZ DirectInput Conversion
 
 **EFZ向けDirectInput入力形式変換MOD**
 
@@ -32,7 +32,7 @@ A user-mode DirectInput conversion mod for Eternal Fighter Zero (EFZ), initially
 RAP VX
   -> Windows標準ドライバ
   -> DirectInput
-  -> EfzDirectInputConversion
+  -> EFZDirectInputConversion
   -> EFZ既存入力処理
   -> EfzRevival既存同期処理
 ```
