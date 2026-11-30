@@ -1,0 +1,29 @@
+# Visual Studio / local IDE state
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+
+# Build outputs
+/build/
+/out/
+/dist/
+/Debug/
+/Release/
+/x86/
+/x64/
+cmake-build-*/
+CMakeUserPresets.json
+
+# Native compiler/linker intermediates
+*.obj
+*.pch
+*.ilk
+*.pdb
+*.idb
+*.tlog
+*.ipch
+
+# Local runtime logs
+*.log
