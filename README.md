@@ -4,8 +4,8 @@
 
 A user-mode DirectInput conversion mod for Eternal Fighter Zero (EFZ), initially targeting the HORI Real Arcade Pro.VX (RAP VX).
 
-> **開発状況：開発準備段階**
-> 現時点では実装・ビルド・実機検証を行っていません。以下は開発目標であり、動作保証ではありません。
+> **開発状況：ローカル導入済み・対戦互換性は検証中**
+> x86 Release DLLをビルド済みです。RAP VX-SAの2種類のUSB IDに加え、公開資料で識別できるHORI Xbox 360向け機種を条件付きで対象にしています。機種別の確認状況は [HORI機種一覧](docs/HORI-COMPATIBILITY.md) を参照してください。
 
 ## 概要
 
@@ -37,16 +37,18 @@ RAP VX
   -> EfzRevival既存同期処理
 ```
 
-POVからXY軸への変換は第一候補です。実際の入力API、デバイス出力、MODロード順序を確認した上で実装方式を決定します。
+対象機種でEFZの軸範囲設定が失敗する条件を補い、DirectInputの既存呼び出し内でPOVをXY軸へ変換します。導入・削除・ビルドは [利用手順](docs/USAGE.md) を参照してください。
 
 ## 開発状況
 
-- [ ] RAP VXとEFZの入力経路調査
+- [x] RAP VXとEFZの入力経路調査
 - [ ] EfzModManager・EfzRevivalとの互換性調査
-- [ ] 入力変換MODの実装とReleaseビルド
+- [x] 入力変換MODの実装とReleaseビルド
 - [ ] 実機入力・遅延検証
 - [ ] 片側導入を含むネット対戦・リプレイ互換性検証
-- [ ] 配布パッケージと導入手順の整備
+- [x] 配布パッケージと導入手順の整備
+
+実機結果と未検証の項目は [検証結果](docs/VALIDATION.md) を参照してください。
 
 詳細な開発要件は [docs/REQUIREMENTS.md](docs/REQUIREMENTS.md) を参照してください。
 

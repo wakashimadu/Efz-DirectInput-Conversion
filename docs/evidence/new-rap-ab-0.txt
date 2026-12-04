@@ -1,0 +1,11 @@
+product=Arcade Stick (REAL ARCADE Pro.VX) product_id=f5021bad
+SetProperty range [-1000,1000] X=80070002 Y=80070002
+DI7 caps axes=0 pov=1 buttons=10
+reads=20000 ns/read=46.14
+reads=20000 ns/read=44.38
+reads=20000 ns/read=45.00
+reads=20000 ns/read=48.30
+reads=20000 ns/read=44.63
+reads=20000 ns/read=44.11
+reads=20000 ns/read=44.05
+invalid_size=80070057 unacquired=8007000c
