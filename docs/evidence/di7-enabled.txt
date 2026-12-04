@@ -1,0 +1,22 @@
+product=Arcade Stick (REAL ARCADE Pro.VX) product_id=550124c6
+SetProperty range [-1000,1000] X=00000000 Y=00000000
+DI7 caps axes=0 pov=1 buttons=10
+reads=20000 ns/read=49.58
+reads=20000 ns/read=48.95
+reads=20000 ns/read=48.12
+reads=20000 ns/read=47.52
+reads=20000 ns/read=47.66
+reads=20000 ns/read=49.07
+reads=20000 ns/read=48.31
+invalid_size=80070057 unacquired=8007000c
+product=Arcade Stick (REAL ARCADE Pro.VX) product_id=550124c6
+SetProperty range [-1000,1000] X=00000000 Y=00000000
+DI7 caps axes=0 pov=1 buttons=10
+reads=20000 ns/read=52.85
+reads=20000 ns/read=56.22
+reads=20000 ns/read=49.53
+reads=20000 ns/read=48.39
+reads=20000 ns/read=47.49
+reads=20000 ns/read=48.11
+reads=20000 ns/read=47.71
+invalid_size=80070057 unacquired=8007000c

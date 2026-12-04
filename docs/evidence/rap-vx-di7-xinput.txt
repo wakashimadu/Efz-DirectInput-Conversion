@@ -1,0 +1,136 @@
+product=Arcade Stick (REAL ARCADE Pro.VX) product_id=550124c6
+SetProperty range [-1000,1000] X=80070002 Y=80070002
+DI7 caps axes=0 pov=1 buttons=10
+0 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000000
+0 XI slot=0 connected=1 mask=0000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+0 XI slot=1 connected=0 mask=0000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+0 XI slot=2 connected=0 mask=0000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+0 XI slot=3 connected=0 mask=0000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+21359 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=0 buttons=00000000
+21359 XI slot=0 connected=1 mask=0001 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+21766 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4500 buttons=00000000
+21766 XI slot=0 connected=1 mask=0009 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+22109 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=9000 buttons=00000000
+22109 XI slot=0 connected=1 mask=0008 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+23156 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000000
+23156 XI slot=0 connected=1 mask=0000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+23297 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=0 buttons=00000000
+23297 XI slot=0 connected=1 mask=0001 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+23812 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000000
+23812 XI slot=0 connected=1 mask=0000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+24219 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=9000 buttons=00000000
+24219 XI slot=0 connected=1 mask=0008 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+24266 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4500 buttons=00000000
+24266 XI slot=0 connected=1 mask=0009 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+24937 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=9000 buttons=00000000
+24937 XI slot=0 connected=1 mask=0008 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+24969 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000000
+24969 XI slot=0 connected=1 mask=0000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+25437 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=9000 buttons=00000000
+25437 XI slot=0 connected=1 mask=0008 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+25953 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000000
+25953 XI slot=0 connected=1 mask=0000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+26359 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=9000 buttons=00000000
+26359 XI slot=0 connected=1 mask=0008 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+26391 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=13500 buttons=00000000
+26391 XI slot=0 connected=1 mask=000a lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+26828 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000000
+26828 XI slot=0 connected=1 mask=0000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+27187 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=18000 buttons=00000000
+27187 XI slot=0 connected=1 mask=0002 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+27578 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000000
+27578 XI slot=0 connected=1 mask=0000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+27922 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=18000 buttons=00000000
+27922 XI slot=0 connected=1 mask=0002 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+27953 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=22500 buttons=00000000
+27953 XI slot=0 connected=1 mask=0006 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+28297 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=18000 buttons=00000000
+28297 XI slot=0 connected=1 mask=0000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+28328 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000000
+28641 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=27000 buttons=00000000
+28641 XI slot=0 connected=1 mask=0004 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+29125 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000000
+29125 XI slot=0 connected=1 mask=0000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+29453 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=31500 buttons=00000000
+29453 XI slot=0 connected=1 mask=0005 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+29937 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000000
+29937 XI slot=0 connected=1 mask=0000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+30250 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=0 buttons=00000000
+30250 XI slot=0 connected=1 mask=0001 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+30937 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000000
+30937 XI slot=0 connected=1 mask=0000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+32531 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000002
+32531 XI slot=0 connected=1 mask=2000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+33172 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000000
+33172 XI slot=0 connected=1 mask=0000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+33484 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000001
+33484 XI slot=0 connected=1 mask=1000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+33844 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000000
+33844 XI slot=0 connected=1 mask=0000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+34156 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000004
+34156 XI slot=0 connected=1 mask=4000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+34484 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000000
+34484 XI slot=0 connected=1 mask=0000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+34703 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000100
+34703 XI slot=0 connected=1 mask=0000 lt=255 rt=0 lx=0 ly=0 rx=0 ry=0
+35000 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000000
+35000 XI slot=0 connected=1 mask=0000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+35141 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000004
+35141 XI slot=0 connected=1 mask=4000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+36000 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000000
+36000 XI slot=0 connected=1 mask=0000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+36156 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000008
+36156 XI slot=0 connected=1 mask=8000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+36531 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000000
+36531 XI slot=0 connected=1 mask=0000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+36703 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000200
+36703 XI slot=0 connected=1 mask=0000 lt=0 rt=255 lx=0 ly=0 rx=0 ry=0
+37031 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000000
+37031 XI slot=0 connected=1 mask=0000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+37219 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000010
+37219 XI slot=0 connected=1 mask=0100 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+37719 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000000
+37719 XI slot=0 connected=1 mask=0000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+37891 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000020
+37891 XI slot=0 connected=1 mask=0200 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+38219 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000000
+38219 XI slot=0 connected=1 mask=0000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+39062 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000080
+39062 XI slot=0 connected=1 mask=0010 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+39375 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000000
+39375 XI slot=0 connected=1 mask=0000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+42484 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000300
+42484 XI slot=0 connected=1 mask=0000 lt=255 rt=255 lx=0 ly=0 rx=0 ry=0
+44203 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000200
+44203 XI slot=0 connected=1 mask=0000 lt=0 rt=255 lx=0 ly=0 rx=0 ry=0
+44234 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000000
+44234 XI slot=0 connected=1 mask=0000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+44875 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000001
+44875 XI slot=0 connected=1 mask=3000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+44906 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000003
+45812 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000001
+45812 XI slot=0 connected=1 mask=1000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+45844 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000000
+45844 XI slot=0 connected=1 mask=0000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+218875 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000080
+218875 XI slot=0 connected=1 mask=0010 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+219281 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000000
+219281 XI slot=0 connected=1 mask=0000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+229719 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000004
+229719 XI slot=0 connected=1 mask=4000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+229766 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000006
+229766 XI slot=0 connected=1 mask=6000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+229797 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000106
+229797 XI slot=0 connected=1 mask=6000 lt=255 rt=0 lx=0 ly=0 rx=0 ry=0
+229969 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000107
+229969 XI slot=0 connected=1 mask=7000 lt=255 rt=0 lx=0 ly=0 rx=0 ry=0
+230031 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000106
+230031 XI slot=0 connected=1 mask=6000 lt=255 rt=0 lx=0 ly=0 rx=0 ry=0
+230062 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000006
+230062 XI slot=0 connected=1 mask=6000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+230125 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000000
+230125 XI slot=0 connected=1 mask=0000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0
+231969 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000100
+231969 XI slot=0 connected=1 mask=0000 lt=255 rt=0 lx=0 ly=0 rx=0 ry=0
+232000 DI x=0 y=0 z=0 rx=0 ry=0 rz=0 pov=4294967295 buttons=00000000
+232000 XI slot=0 connected=1 mask=0000 lt=0 rt=0 lx=0 ly=0 rx=0 ry=0

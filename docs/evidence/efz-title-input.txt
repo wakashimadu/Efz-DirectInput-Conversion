@@ -1,0 +1,14 @@
+devices=0 x=0 y=0 pov=0 buttons=000
+devices=0 x=0 y=0 pov=4294967295 buttons=000
+devices=1 x=0 y=0 pov=4294967295 buttons=000
+devices=1 x=0 y=-1000 pov=0 buttons=000
+devices=1 x=1000 y=-1000 pov=4500 buttons=000
+devices=1 x=1000 y=0 pov=9000 buttons=000
+devices=1 x=1000 y=1000 pov=13500 buttons=000
+devices=1 x=0 y=1000 pov=18000 buttons=000
+devices=1 x=-1000 y=1000 pov=22500 buttons=000
+devices=1 x=-1000 y=0 pov=27000 buttons=000
+devices=1 x=-1000 y=-1000 pov=31500 buttons=000
+devices=1 x=0 y=-1000 pov=0 buttons=000
+devices=1 x=0 y=0 pov=4294967295 buttons=000
+devices=1 x=0 y=0 pov=4294967295 buttons=002
